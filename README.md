@@ -6,7 +6,7 @@ Adonay Demewez Gebremedhin, Mohamad Alansari, Wessam Shehieb, Muzammal Naseer, H
 
 ## Summary
 
-We study the task of event-based promptable video segmentation via knowledge transfer learning. We show event streams particularly benefit from prompting as they often get sparse and intermittent during low motion scenarios. We build Event Memory-as-Prompt Segmentation (E-MAPS), which learns RGB priors and transforms object memory to sparse prompts that are then fed into a segmentation decoder. To support this task and model we build the EViM dataset with a carefully designed semi-automatic annotation pipeline.
+We study the task of event-based promptable video segmentation via knowledge transfer learning. We show event streams particularly benefit from prompting as they often get sparse and intermittent during low motion scenarios. We build Event Memory-as-Prompt Segmentation (E-MAPS), which learns RGB priors and transforms object memory to sparse prompts that are then fed into a segmentation decoder. To support this task and model we build the EViM dataset comprising of RGB-events-mask triplets built with a carefully designed semi-automatic annotation pipeline.
 
 ## Task
 
