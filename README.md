@@ -1,6 +1,6 @@
 # E-MAPS: Event-Based Promptable Video Segmentation with Memory-as-Prompt
 
-**WACV 2027**
+**WACV 2027** | [Paper](https://arxiv.org/abs/2611.33017)
 
 Adonay Demewez Gebremedhin, Mohamad Alansari, Wessam Shehieb, Muzammal Naseer, Hasan AlMarzouqi, Sajid Javed, Naoufel Werghi
 
