@@ -42,3 +42,13 @@ This work is under the Apache License 2.0.
 EViM annotations are derived from [N-ImageNet](https://github.com/82magnolia/n_imagenet) and [DSEC-Detection](https://github.com/uzh-rpg/dsec-det). Any derivative materials remain governed by their respective upstream licenses (see [third_party_licenses/](third_party_licenses/)).
 
 
+## Citation
+
+```bibtex
+@article{gebremedhin2026emaps,
+  title={E-MAPS: Event-Based Promptable Video Segmentation with Memory-as-Prompt},
+  author={Gebremedhin, Adonay Demewez and Alansari, Mohamad and Shehieb, Wessam and Naseer, Muzammal and AlMarzouqi, Hasan and Javed, Sajid and Werghi, Naoufel},
+  journal={arXiv preprint arXiv:2611.33017},
+  year={2026}
+}
+```
