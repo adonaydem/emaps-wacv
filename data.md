@@ -16,7 +16,7 @@ Download the N-ImageNet event recordings from the official repository: [82magnol
 
 Download DSEC-Detection from the official repository: [uzh-rpg/dsec-det](https://github.com/uzh-rpg/dsec-det) (data hosted at [dsec.ifi.uzh.ch](https://dsec.ifi.uzh.ch)). The EViM annotations for DSEC are here:
 
-- [EViM DSEC annotations](https://drive.google.com/file/d/1jXDwFJ7RoXK3wFzIvl9oxJqMpwaEOFRP/view?usp=sharing)
+- [EViM DSEC annotations (training only)](https://drive.google.com/file/d/1jXDwFJ7RoXK3wFzIvl9oxJqMpwaEOFRP/view?usp=sharing)
 
 ### EOS
 
