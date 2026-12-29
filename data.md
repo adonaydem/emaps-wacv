@@ -35,8 +35,6 @@ EventData/
 
 ## Training data configuration
 
-Set the dataset roots in the JSON configs. `configs/stage1/dataset_config.json` mixes `n-imagenet`, `dsec` and `eos`; `configs/stage2/dataset_config.json` uses `dsec` and `eos`. Each entry has a `type`, the roots for that source, and a sampling `weight`:
-
 | Key | Meaning |
 |---|---|
 | `type` | `n-imagenet`, `dsec` or `eos` |
