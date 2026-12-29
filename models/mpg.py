@@ -35,6 +35,9 @@ def _group_norm(channels: int) -> nn.GroupNorm:
 
 
 class MPG(nn.Module):
+    """
+    Equivalent to MAP (Memory-Aware Prompting) module in the paper.
+    """
     def __init__(
         self,
         embed_dim=256,

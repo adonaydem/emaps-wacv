@@ -43,9 +43,8 @@ class RTEEFeatureExtractor(nn.Module):
 
 class Event2TinySAMAdapter(nn.Module):
     """
-    F1-only adapter: channel compression + explicit-size interpolation upsampling + refinement convs.
+    Equivalent to E2T (Event-to-Token) Adapter in the paper.
     """
-
     def __init__(
         self,
         in_channels: int = 256,

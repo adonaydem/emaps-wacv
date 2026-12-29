@@ -9,6 +9,9 @@ from models.mpg import MPG
 
 
 class SAM_EV(nn.Module):
+    """
+    Equivalent to E-MAPS in the paper.
+    """
     def __init__(self, ecos_cfg, sam_model, mpg_tokens=1):
         super().__init__()
         self.logger = logging.getLogger(__name__)
