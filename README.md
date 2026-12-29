@@ -61,13 +61,13 @@ The EViM dataset and its download links are documented in [data.md](data.md).
 
 ## Checkpoints
 
-[checkpoint_best.pth](https://drive.google.com/file/d/1ykOaS6IRheW9i1KpuNNB8I2GW2mQWxHa/view?usp=sharing)
+Download Checkpoint using this [link](https://drive.google.com/file/d/1ykOaS6IRheW9i1KpuNNB8I2GW2mQWxHa/view?usp=sharing).
 
 ## Training
 
 E-MAPS is trained in two stages.
 
-Download the TinySAM checkpoint [`tinysam_42.3.pth`](https://github.com/xinghaochen/TinySAM/releases/download/3.0/tinysam_42.3.pth), set the checkpoint paths inside each script, then run them in order. 
+Download the TinySAM checkpoint using this [link](https://github.com/xinghaochen/TinySAM/releases/download/3.0/tinysam_42.3.pth), set the checkpoint paths inside each script, then run them in order. 
 
 Stage I:
 ```bash
