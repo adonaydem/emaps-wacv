@@ -14,7 +14,7 @@
 
 
 <p align="center">
-  <img src="assets/evimhm_examples.gif" alt="Data" width="80%">
+  <img src="assets/evimhm_examples.gif" alt="Data" width="50%">
   <br>
   <sub><b>Data</b></sub>
 </p>

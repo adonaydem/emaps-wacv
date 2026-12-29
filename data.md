@@ -52,7 +52,7 @@ Set the dataset roots in the JSON configs. `configs/stage1/dataset_config.json` 
 
 `evim/eval.py` scores VOS (Video Object Segmentation) task on the EViM500, EViM1000 and EViM-HM benchmarks. 
 
-This evaluation needs the DSEC test sequences (as specified above) and the annotation file (Download [`EViM_DSEC_Eval.json`](https://drive.google.com/file/d/1oATPb24TvKxRpn3_jf40o-oaeheVzI0o/view?usp=sharing)).
+This evaluation needs the DSEC test sequences (as specified above) and the annotations (Download [`EViM_DSEC_Eval.json`](https://drive.google.com/file/d/1oATPb24TvKxRpn3_jf40o-oaeheVzI0o/view?usp=sharing)).
 
 ```
 EViM_DSEC_Eval.json                EViM evaluation annotations
