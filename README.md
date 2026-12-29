@@ -41,7 +41,7 @@ We study the task of event-based promptable video segmentation via knowledge tra
 
 - [x] Release dataset
 - [x] Release model code
-- [] Release model checkpoint
+- [x] Release model checkpoint
 
 ## Installation
 
