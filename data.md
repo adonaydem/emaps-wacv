@@ -1,6 +1,8 @@
 # EViM Dataset
 
-E-MAPS trains on three event datasets: N-ImageNet and DSEC-Detection, which together form EViM, plus the EOS dataset. This file covers downloading each source and running evaluation on the EViM benchmarks.
+E-MAPS trains on three event datasets: N-ImageNet and DSEC-Detection, which together form EViM, plus the EOS dataset. 
+
+EViM evaluation protocol is built upon DSEC (see below).
 
 ## Source datasets
 
