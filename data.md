@@ -79,6 +79,3 @@ python evim/eval.py --benchmark evim500 \
 
 `--benchmark` is `evim500`, `evim1000` or `evimhm`.
 
-## License
-
-EViM annotations are derived from [N-ImageNet](https://github.com/82magnolia/n_imagenet) and [DSEC-Detection](https://github.com/uzh-rpg/dsec-det), and remain governed by their respective upstream licenses (see [third_party_licenses/](third_party_licenses/)).
