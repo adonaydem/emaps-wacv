@@ -1,0 +1,22 @@
+[
+{"sequence": "interlaken_00_a", "start_frame": 674, "num_frames": 400, "track_id": 0, "label_track_ids": [0]},
+{"sequence": "interlaken_00_b", "start_frame": 49, "num_frames": 400, "track_id": 0, "label_track_ids": [0]},
+{"sequence": "interlaken_01_a", "start_frame": 1806, "num_frames": 400, "track_id": 46, "label_track_ids": [46]},
+{"sequence": "thun_01_b", "start_frame": 172, "num_frames": 400, "track_id": 83, "label_track_ids": [83]},
+{"sequence": "thun_02_a", "start_frame": 1, "num_frames": 400, "track_id": 1, "label_track_ids": [1]},
+{"sequence": "thun_02_a", "start_frame": 39, "num_frames": 400, "track_id": 8, "label_track_ids": [8]},
+{"sequence": "thun_02_a", "start_frame": 65, "num_frames": 300, "track_id": 41, "label_track_ids": [41]},
+{"sequence": "thun_02_a", "start_frame": 278, "num_frames": 300, "track_id": 101, "label_track_ids": [101]},
+{"sequence": "thun_02_a", "start_frame": 348, "num_frames": 200, "track_id": 117, "label_track_ids": [117]},
+{"sequence": "thun_02_a", "start_frame": 662, "num_frames": 400, "track_id": 4, "label_track_ids": [4]},
+{"sequence": "thun_02_a", "start_frame": 1685, "num_frames": 200, "track_id": 626, "label_track_ids": [626]},
+{"sequence": "thun_02_a", "start_frame": 2119, "num_frames": 400, "track_id": 698, "label_track_ids": [698]},
+{"sequence": "thun_02_a", "start_frame": 2822, "num_frames": 400, "track_id": 790, "label_track_ids": [790]},
+{"sequence": "thun_02_a", "start_frame": 3683, "num_frames": 200, "track_id": 995, "label_track_ids": [995]},
+{"sequence": "zurich_city_13_a", "start_frame": 78, "num_frames": 300, "track_id": 209, "label_track_ids": [209]},
+{"sequence": "zurich_city_13_b", "start_frame": 2, "num_frames": 300, "track_id": 209, "label_track_ids": [209]},
+{"sequence": "zurich_city_14_b", "start_frame": 137, "num_frames": 400, "track_id": 175, "label_track_ids": [175]},
+{"sequence": "zurich_city_14_c", "start_frame": 828, "num_frames": 100, "track_id": 393, "label_track_ids": [393]},
+{"sequence": "zurich_city_15_a", "start_frame": 168, "num_frames": 200, "track_id": 25, "label_track_ids": [25]},
+{"sequence": "zurich_city_15_a", "start_frame": 252, "num_frames": 200, "track_id": 27, "label_track_ids": [27]}
+]

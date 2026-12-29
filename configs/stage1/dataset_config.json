@@ -1,0 +1,26 @@
+{
+  "datasets": [
+    {
+      "type": "n-imagenet",
+      "event_root": "path/to/n-imagenet/events",
+      "ann_root": "path/to/n-imagenet/annotations",
+      "rgb_root": "path/to/imagenet/images",
+      "weight": 1
+    },
+    {
+      "type": "dsec",
+      "event_root": "path/to/dsec/events",
+      "rgb_root": "path/to/dsec/images",
+      "ann_json": "path/to/dsec/annotations.json",
+      "timestamps_root": "path/to/dsec/timestamps",
+      "weight": 1
+    },
+    {
+      "type": "eos",
+      "event_root": "data/EOS/",
+      "rgb_root": "data/eos_rgb/EventData/",
+      "rgb_key": "rgb_image",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "datasets": [
+    {
+      "type": "dsec",
+      "event_root": "path/to/dsec/events",
+      "rgb_root": "path/to/dsec/images",
+      "ann_json": "path/to/dsec/annotations.json",
+     
+      "timestamps_root":"path/to/dsec/timestamps",
+      "weight": 1,
+      "image_size": 512,
+      "sensor_shape": [480, 640]
+    },
+    {
+      "type": "eos",
+      "event_root": "data/EOS/",
+      "rgb_root": "data/eos_rgb/EventData/",
+      "rgb_key": "rgb_image",
+      "ann": "data.json",
+    
+      "imset": "event_train.txt",
+      "data_mode": "event_ori",
+      "label_mode": "event_label_format",
+      "weight": 1,
+      "image_size": 512
+    }
+  ]
+}
