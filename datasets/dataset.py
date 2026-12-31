@@ -64,8 +64,7 @@ class DataTrain(data.Dataset):
                             for chunk in track_chunks:
                                 self.samples.append((video_name, start_idx, chunk))
                                 self.obj_counts.append(len(chunk))
-                                self.samples.append((video_name, start_idx, chunk))
-                                self.obj_counts.append(len(chunk))
+                 
 
         self.logger = logging.getLogger(__name__)
         self.logger.info(f'load : {len(self.video_name_list)} videos, {len(self.samples)} samples.')

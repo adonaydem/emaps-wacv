@@ -219,12 +219,11 @@ class Trainer:
         self.build_model(stage1)
         self.setup_optimizer()
 
+        latest = os.path.join(args.output_dir, "checkpoint_latest.pth")
         if args.resume:
             self.resume_checkpoint(args.resume)
-        elif args.auto_resume:
-            latest = os.path.join(args.output_dir, "checkpoint_latest.pth")
-            if os.path.exists(latest):
-                self.resume_checkpoint(latest)
+        elif args.auto_resume and os.path.exists(latest):
+            self.resume_checkpoint(latest)
         else:
             adapter = {k.replace("adapter.", ""): v for k, v in stage1.items() if k.startswith("adapter.")}
             self.model.adapter.load_state_dict(adapter, strict=True)

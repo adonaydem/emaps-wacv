@@ -38,7 +38,7 @@ cfg.DATA.DATASETS = [
     },
     {
         'TYPE': 'DSEC',
-        'ROOT': 'data/DSEC/dsec_events/dsec_events/ct-rate-storage/dsec/',
+        'ROOT': 'data/DSEC',
         'ANN_FILE': 'data/EViM_DSEC_Eval.json',
         'SPLIT': 'train',
         'WINDOW_US': 50000,

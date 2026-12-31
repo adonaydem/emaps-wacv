@@ -18,7 +18,9 @@ Download the N-ImageNet event recordings from the official repository: [82magnol
 
 Download DSEC-Detection from the official repository: [uzh-rpg/dsec-det](https://github.com/uzh-rpg/dsec-det) (data hosted at [dsec.ifi.uzh.ch](https://dsec.ifi.uzh.ch)). The EViM annotations for DSEC are here:
 
-- [EViM DSEC annotations (training only)](https://drive.google.com/file/d/1jXDwFJ7RoXK3wFzIvl9oxJqMpwaEOFRP/view?usp=sharing)
+- Download [EViM DSEC annotations here (training only)](https://drive.google.com/file/d/1d1Ve2Ysk4WzLzKAXvO20yfTWo3xCYTlp/view?usp=sharing). This holds only training and validation annotations for DSEC. In the file, sequences tagged "split": "test" are the held-out validation set (zurich_city_16a–21a).
+
+- For the EViM benchmark evaluation, use the following annotations (Download [`EViM_DSEC_Eval.json`](https://drive.google.com/file/d/1oATPb24TvKxRpn3_jf40o-oaeheVzI0o/view?usp=sharing)).
 
 ### EOS
 
@@ -47,6 +49,12 @@ EventData/
 | `weight` | sampling weight in the mixed loader |
 | `image_size` | training resolution |
 | `sensor_shape` | event sensor resolution, `[H, W]` |
+
+## Validation (training)
+
+Validation uses the N-ImageNet validation split, the EOS test split and DSEC validation split (EOS and N-ImageNet are not used for benchmark evaluation).
+
+The same validation protocol is used for all fine-tuned baselines.
 
 ## Evaluation
 

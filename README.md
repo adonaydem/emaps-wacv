@@ -37,11 +37,9 @@
 We study the task of event-based promptable video segmentation via knowledge transfer learning. We show event streams particularly benefit from prompting as they often get sparse and intermittent during low motion scenarios. We build Event Memory-as-Prompt Segmentation (E-MAPS), which learns RGB priors and transforms object memory to sparse prompts that are then fed into a segmentation decoder. To support this task and model we build the EViM dataset comprising of RGB-events-mask triplets built with a carefully designed semi-automatic annotation pipeline.
 
 
-## To-do
+## News
 
-- [x] Release dataset
-- [x] Release model code
-- [x] Release model checkpoint
+- **Dec 2026** — Dataset clarification: in the DSEC training annotations, sequences tagged `split: test` are the held-out **validation** set (`zurich_city_16a–21a`), matching the original DSEC-detection split.
 
 ## Installation
 
