@@ -39,7 +39,7 @@ We study the task of event-based promptable video segmentation via knowledge tra
 
 ## News
 
-- **Dec 2026** — Dataset clarification: in the DSEC training annotations, sequences tagged `split: test` are the held-out **validation** set (`zurich_city_16a–21a`), matching the original DSEC-detection split.
+- **Dec 2026**:  Dataset clarification: in the DSEC training annotations, sequences tagged `split: test` are the held-out **validation** set (`zurich_city_16a–21a`), matching the original DSEC-detection split.
 
 ## Installation
 
