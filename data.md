@@ -24,18 +24,7 @@ Download DSEC-Detection from the official repository: [uzh-rpg/dsec-det](https:/
 
 ### EOS
 
-Download the [EOS](https://drive.google.com/file/d/1qGugNiY3dMWgFwxYXurAJ4L_xjhq8SMQ/view?usp=share_link) dataset and organize it as:
-
-```
-EventData/
-  00001/
-    e2vid_images/  event_5/  event_image/  event_label_format/  event_ori/  rgb_image/
-  00002/
-    ...
-  data.json
-  event_train.txt
-  event_test.txt
-```
+Download the [EOS](https://github.com/BIT-Vision/ECOS) dataset.
 
 ## Training data configuration
 
