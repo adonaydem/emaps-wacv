@@ -65,7 +65,7 @@ Download Checkpoint using this [link](https://drive.google.com/file/d/1ykOaS6IRh
 
 E-MAPS is trained in two stages.
 
-Download the TinySAM checkpoint using this [link](https://github.com/xinghaochen/TinySAM/releases/download/3.0/tinysam_42.3.pth), set the checkpoint paths inside each script, then run them in order. 
+Download the TinySAM checkpoint using this [link](https://github.com/xinghaochen/TinySAM#evaluation), set the checkpoint paths inside each script, then run them in order. 
 
 Stage I:
 ```bash
